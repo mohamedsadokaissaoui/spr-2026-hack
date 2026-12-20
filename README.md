@@ -325,4 +325,3 @@ python src/train_salsa.py
 - Z. Zhang, M. Sabuncu, *Generalized Cross Entropy Loss for Training Deep Neural Networks with Noisy Labels*, NeurIPS 2018: [arXiv:1805.07836](https://arxiv.org/abs/1805.07836)
 - Qwen team, Qwen2.5 and Qwen3 model families
 - ACR, *BI-RADS® Atlas*, 5th edition
-- 
